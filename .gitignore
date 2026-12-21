@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+c/klt_check
+out/
+data/
+.DS_Store

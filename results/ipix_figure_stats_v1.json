@@ -1,0 +1,16 @@
+{
+ "source": "results/ipix_v1.json",
+ "M": 256,
+ "cases": 28,
+ "margin_above_diagonal": 24,
+ "margin_measured_median": 0.2200789591323264,
+ "margin_predicted_median": 0.1683370638700914,
+ "margin_corr_log": 0.9980632242453291,
+ "margin_corr_linear": 0.994345066307192,
+ "margin_cases_in_log_corr": 28,
+ "coder_below_zero": 23,
+ "coder_median_db": -0.5932244827726958,
+ "coder_model_median_db": -0.7310785793857596,
+ "coder_below_model": 9,
+ "coder_corr": 0.9081495916833299
+}
